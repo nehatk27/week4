@@ -55,7 +55,7 @@ class UserStore extends EventEmitter {
   }
 
   updateUser(id, updateData) {
-    this.user = this.users.map((u) =>
+    this.users = this.users.map((u) =>
       u.id === id ? { ...u, ...updateData } : u,
     );
     this.emit("userUpdated", id, updateData);
