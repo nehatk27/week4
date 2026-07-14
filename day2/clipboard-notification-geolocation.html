@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>clipboard-notification-geolocation</title>
+  </head>
+  <body>
+    <h3 id="text">"This is a sample text to copy to clipboard"</h3>
+    <button id="copyBtn">Copy to clipboard</button>
+    <button id="pasteBtn">Paste from clipboard!</button>
+
+    <h3>Request Permission for desktop notifications:</h3>
+    <button id="notifyBtn">Notify Me</button>
+
+    <h3>Form:</h3>
+    <form action="" method="get">
+      <label for="inputText">Type your name:</label>
+      <input type="text" id="inputText" />
+      <button id="submitBtn">Submit</button>
+    </form>
+
+    <h3>Geolocation:</h3>
+    <form action="">
+      <label for="city">City:</label>
+      <input
+        type="text"
+        name="city"
+        id="city"
+        placeholder="Detecting location..."
+        readonly
+      />
+      <button type="button" id="detectLocationBtn">Detect My Location</button>
+    </form>
+
+    <h3>Share:</h3>
+    <button id="shareBtn">Share this page</button>
+
+    <script src="clipboard-notification-geolocation.js"></script>
+  </body>
+</html>
