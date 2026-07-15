@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>history-url-navAPI</title>
+    <link rel="stylesheet" href="history-url-navAPI.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="/" data-route="/">Home</a>
+      <a href="/products" data-route="/products">Products</a>
+      <a href="/about" data-route="/about">About</a>
+    </nav>
+    <nav id="breadcrumb"></nav>
+
+    <main>
+      <section id="home">
+        <h1>Home</h1>
+        <p>Welcome to home page</p>
+      </section>
+
+      <section id="products">
+        <h1>Products</h1>
+        <p>These are our products</p>
+
+        <select id="categoryFilter">
+          <option value="">All</option>
+          <option value="laptop">Laptop</option>
+          <option value="phone">Phone</option>
+          <option value="watch">Watch</option>
+        </select>
+      </section>
+
+      <section id="about">
+        <h1>About</h1>
+        <p>About oru company.</p>
+      </section>
+    </main>
+    <script src="history-url-navAPI.js"></script>
+  </body>
+</html>
