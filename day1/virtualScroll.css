@@ -1,0 +1,26 @@
+#viewport {
+  height: 400px;
+  border: 1px solid #ccc;
+  overflow-y: auto;
+  position: relative;
+}
+
+#scroll-canvas {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: -1;
+}
+
+#list-content {
+  background-color: lightcyan;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 15px;
+  border-bottom: 1px solid #c5c5c5;
+  box-sizing: border-box;
+}
