@@ -1,0 +1,24 @@
+nav {
+  margin-bottom: 30px;
+}
+
+nav a {
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+section {
+  display: none;
+}
+
+.active-page {
+  display: block;
+}
+
+.active-link {
+  color: white;
+  background-color: royalblue;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
